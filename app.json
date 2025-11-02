@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Stock Mirror",
+    "slug": "stock-mirror",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.stockmirror.app"
+    },
+    "android": {
+      "package": "com.stockmirror.app"
+    }
+  }
+}
