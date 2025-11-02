@@ -174,8 +174,8 @@ This project is for educational purposes only. It is not affiliated with or endo
 
 **Saurabh**
 
-- GitHub: [@yourusername](https://github.com/Shubham15-sharma)
-- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/shubham-sharma-34ba30243/)
+- GitHub: [@Shubham Sharma](https://github.com/Shubham15-sharma)
+- LinkedIn: [Shubham Sharma](https://www.linkedin.com/in/shubham-sharma-34ba30243/)
 
 ---
 
